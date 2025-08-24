@@ -101,7 +101,7 @@ public class ConsoleService
 		
 		while (string.IsNullOrEmpty(queryString))
 		{
-			Console.Write("Напиши запрос к LLM: ");
+			Console.Write("Напиши запрос к ИИ: ");
 			
 			queryString = Console.ReadLine();
 		}
