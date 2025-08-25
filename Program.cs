@@ -4,7 +4,7 @@ using Microsoft.Extensions.AI;
 try
 {
 	//Создаем клиента для Ollama. По умолчанию Ollama запускается по адресу - "http://localhost:11434/"
-	using IChatClient client = new OllamaChatClient(new Uri("http://localhost:11434/"), "phi4-mini");
+	IChatClient client = new OllamaChatClient(new Uri("http://localhost:11434/"), "phi4-mini");
 	
 	//Для простоты создаем обертку при помощи паттерна Фасад
 	using var facade = new ChatFacade(client);
